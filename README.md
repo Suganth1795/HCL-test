@@ -33,7 +33,7 @@ HCL-test/
 │   ├── 04_group_by_average.sql
 │   └── 05_commit_rollback.sql
 └── outputs/
-    └── execution_results.md
+    └── execution_results.png
 ```
 
 ---
@@ -152,7 +152,9 @@ sqlite3 -bail -header -column test_hcl.db ".read sql/05_commit_rollback.sql"
    - `DSA102` (3 students): `81.5`
 4. **COMMIT & ROLLBACK (`05_commit_rollback.sql`):** Committed `INSERT`/`UPDATE` persists (7 students total); rolled-back `UPDATE`/`DELETE` is completely undone.
 
-All scripts were executed and verified on **SQLite 3.42.0**. Full command outputs are recorded in [outputs/execution_results.md](outputs/execution_results.md).
+All scripts were executed and verified on **SQLite 3.42.0**. The captured compiler/CLI output is saved in [outputs/execution_results.png](outputs/execution_results.png):
+
+![SQLite Execution Results](outputs/execution_results.png)
 
 ---
 
